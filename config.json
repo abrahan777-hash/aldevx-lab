@@ -1,0 +1,130 @@
+{
+  "scan_roots": [],
+  "scan_drives": [
+    "C:\\",
+    "D:\\"
+  ],
+  "scan_common_folders": true,
+  "include_exe_names": [
+    "game",
+    "launcher",
+    "start"
+  ],
+  "exclude_dir_names": [
+    "windows",
+    "program files",
+    "program files (x86)",
+    "$recycle.bin",
+    "system volume information",
+    "windowsapps",
+    "node_modules",
+    ".git"
+  ],
+  "max_scan_depth": 8,
+  "detectors": {
+    "steam": true,
+    "epic": true,
+    "xbox": true,
+    "bluestacks": true,
+    "emulators": true,
+    "folders": true
+  },
+  "bluestacks": {
+    "install_dir": "",
+    "data_dir": "",
+    "include_non_game_android_apps": false,
+    "launch_wait_seconds": 15
+  },
+  "theme": "cian_neon",
+  "images_dir": "C:\\Users\\Usuario\\Downloads\\ALDEVX_GAME_HUB_starter\\ALDEVX_GAME_HUB\\data\\cache",
+  "fetch_online_metadata": true,
+  "minimize_on_launch": false,
+  "confirm_before_delete": true,
+  "show_hidden_games": false,
+  "emulators": [
+    {
+      "id": "pcsx2",
+      "name": "PCSX2",
+      "system": "PlayStation 2",
+      "exe_path": "",
+      "rom_dirs": [],
+      "extensions": [
+        ".iso",
+        ".chd",
+        ".cso",
+        ".bin",
+        ".gz"
+      ],
+      "args_template": "\"{rom}\"",
+      "enabled": true
+    },
+    {
+      "id": "rpcs3",
+      "name": "RPCS3",
+      "system": "PlayStation 3",
+      "exe_path": "",
+      "rom_dirs": [],
+      "extensions": [
+        ".iso",
+        ".bin",
+        ".eboot"
+      ],
+      "args_template": "\"{rom}\"",
+      "enabled": true
+    },
+    {
+      "id": "ppsspp",
+      "name": "PPSSPP",
+      "system": "PSP",
+      "exe_path": "",
+      "rom_dirs": [],
+      "extensions": [
+        ".iso",
+        ".cso",
+        ".pbp"
+      ],
+      "args_template": "\"{rom}\"",
+      "enabled": true
+    },
+    {
+      "id": "retroarch",
+      "name": "RetroArch",
+      "system": "Multi-sistema",
+      "exe_path": "",
+      "rom_dirs": [],
+      "extensions": [
+        ".sfc",
+        ".smc",
+        ".nes",
+        ".gba",
+        ".gbc",
+        ".gb",
+        ".n64",
+        ".z64",
+        ".md",
+        ".cue",
+        ".chd",
+        ".iso",
+        ".zip"
+      ],
+      "args_template": "\"{rom}\"",
+      "enabled": true
+    },
+    {
+      "id": "dolphin",
+      "name": "Dolphin",
+      "system": "GameCube / Wii",
+      "exe_path": "",
+      "rom_dirs": [],
+      "extensions": [
+        ".iso",
+        ".rvz",
+        ".gcm",
+        ".wbfs",
+        ".wad"
+      ],
+      "args_template": "-b -e \"{rom}\"",
+      "enabled": true
+    }
+  ]
+}
